@@ -34,12 +34,12 @@
 			</a>
 		</div>
 		<nav id="site-navigation" class="main-navigation">
-				<a href="<?=get_home_url()?>"><div>About us</div></a>
-				<a href="<?=get_home_url()?>/nosotros"><div>Our products</div></a>
-				<a href="<?=get_home_url()?>/blog"><div>Private label</div></a>
-				<a href="<?=get_home_url()?>/contacto"><div>Quality assurance</div></a>
-				<a href="<?=get_home_url()?>/contacto"><div>Blog</div></a>
-				<a href="<?=get_home_url()?>/contacto"><div>Contact</div></a>
+				<a href="<?=get_home_url()?>/about-us"><div>About us</div></a>
+				<a href="<?=get_home_url()?>/our-products"><div>Our products</div></a>
+				<a href="<?=get_home_url()?>/private-label"><div>Private label</div></a>
+				<a href="<?=get_home_url()?>/quality-assurance"><div>Quality assurance</div></a>
+				<a href="<?=get_home_url()?>/blog"><div>Blog</div></a>
+				<a href="<?=get_home_url()?>/contact"><div>Contact</div></a>
 		</nav><!-- #site-navigation -->
 		<div id="boton-hamburguesa">
 			<div></div>

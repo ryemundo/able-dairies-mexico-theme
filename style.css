@@ -244,6 +244,7 @@ button,
 [type="reset"],
 [type="submit"] {
   -webkit-appearance: button;
+  appearance: button;
 }
 
 /**
@@ -1064,9 +1065,6 @@ textarea {
 /* TABLET (WIDTH:900px)
 --------------------------------------------- */
 @media (max-width: 900px) {
-  .site-header {
-    background-color: red;
-  }
   #boton-hamburguesa {
     display: flex;
   }
@@ -1095,15 +1093,128 @@ textarea {
     justify-content: center;
     height: fit-content;
   }
+
   #site-navigation.active {
     left: 0;
+  }
+}
+
+/*--- FOOTER ---*/
+#colophon * {
+  margin: 0;
+  color: #fff;
+}
+
+#colophon h1 {
+  font-family: "Raleway";
+  font-size: 1.3rem;
+}
+
+#colophon a,
+#colophon a:visited,
+#colophon a:hover,
+#colophon a:focus,
+#colophon a:active {
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#colophon a:hover {
+  text-decoration: underline;
+}
+
+#colophon {
+  background-color: var(--dark-blue);
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.links-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.links-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.adding-betterment {
+  width: 350px;
+}
+
+.reserved-rights {
+  background-color: var(--able-blue);
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+.social-logos {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social-logos img {
+  width: 30px;
+}
+
+/* TABLET (WIDTH:900px)
+--------------------------------------------- */
+@media (max-width: 900px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+  .footer-links {
+    gap: auto;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .adding-betterment {
+    width: 300px;
+  }
+  .links-container {
+    align-items: center;
+  }
+  .links-section {
+    align-items: center;
   }
 }
 
 /* MOBILE (WIDTH:600px)
 --------------------------------------------- */
 @media (max-width: 600px) {
-  .site-header {
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .links-container {
+    gap: 20px;
   }
 }
 
