@@ -56,6 +56,7 @@ Nicolas Gallagher and Jonathan Neal https://necolas.github.io/normalize.css/
 :root {
   --dark-blue: #1d3e7c;
   --able-blue: #0085ca;
+  --able-farm-green: #43b02a;
 }
 
 /* Normalize
@@ -539,6 +540,8 @@ table {
 
 /* Links
 --------------------------------------------- */
+
+/*
 a {
   color: #4169e1;
 }
@@ -561,6 +564,7 @@ a:hover,
 a:active {
   outline: 0;
 }
+*/
 
 /* Forms
 --------------------------------------------- */
@@ -1219,16 +1223,477 @@ textarea {
 /*--- HOME PAGE ---*/
 #hero-image {
   width: 100%;
-  height: 100vh;
-  background-color: darkgrey;
+  height: 90vh;
+  background-color: #777;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 20px;
   text-align: center;
+  color: white;
+}
+#hero-image h1 {
+  font-family: "Raleway", serif;
+  font-size: 3rem;
+  line-height: 4rem;
+  margin: 0;
+}
+#hero-image h1 span {
+  font-size: 4.5rem;
+  margin-top: 16px;
+}
+#hero-image p {
+  font-size: 1.4rem;
+  margin: 0;
 }
 .hero-logo {
-  width: 300px;
-  margin-bottom: 20px;
+  width: 200px;
+}
+/*--Products section--*/
+#products-section {
+  display: flex;
+  flex-direction: row;
+  padding: 60px;
+  gap: 20px;
+  justify-content: center;
+}
+.product-card {
+  background-color: var(--dark-blue);
+  color: #fff;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.product-card * {
+  margin: 0;
+}
+.product-card-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+a:visited .button {
+  text-decoration: none;
+}
+.button {
+  background-color: white;
+  color: var(--dark-blue);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: fit-content;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  align-self: flex-end;
+  margin-top: auto;
+  cursor: pointer;
+}
+.button * {
+  margin: 0;
+}
+.button:hover {
+  background-color: var(--able-blue);
+  color: #fff;
+}
+.button p {
+  display: block;
+}
+.button .right-arrow {
+  height: 16px;
+}
+/* TABLET (WIDTH:900px)
+--------------------------------------------- */
+@media (max-width: 900px) {
+  /*--Products section--*/
+  #products-section {
+    padding: 40px;
+  }
+  .product-card-content {
+    gap: 18px;
+  }
+}
+
+/* MOBILE (WIDTH:600px)
+--------------------------------------------- */
+@media (max-width: 600px) {
+  #products-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .product-card {
+    max-width: 100%;
+  }
+}
+
+/*--Our brand section--*/
+
+#our-brand-section {
+  background-color: #666666;
+  color: #fff;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 28px;
+  position: relative;
+}
+
+#our-brand-section h1 {
+  font-family: "Raleway";
+  font-size: 2.6rem;
+  margin: 0;
+  position: absolute;
+  top: 60px;
+  right: 60px;
+}
+
+.our-brand-able-farm-logo {
+  width: 240px;
+}
+
+#our-brand-section p {
+  font-size: 1.4rem;
+  max-width: 600px;
+}
+
+#our-brand-section .button {
+  background-color: var(--able-farm-green);
+  color: white;
+  font-size: 1.4rem;
+  align-self: flex-start;
+}
+
+#our-brand-section .button:hover {
+  background-color: var(--able-blue);
+}
+
+.reset-links,
+.reset-links:visited,
+.reset-links:hover,
+.reset-links:focus,
+.reset-links:active {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* TABLET (WIDTH:900px)
+--------------------------------------------- */
+@media (max-width: 900px) {
+  #our-brand-section {
+    padding: 40px;
+  }
+  .our-brand-able-farm-logo {
+    width: 180px;
+  }
+  #our-brand-section h1 {
+    font-size: 2rem;
+    top: 40px;
+    right: 40px;
+  }
+  #our-brand-section p {
+    font-size: 1.2rem;
+    max-width: 500px;
+  }
+}
+
+/* MOBILE (WIDTH:600px)
+--------------------------------------------- */
+@media (max-width: 600px) {
+  #our-brand-section {
+    padding: 30px 20px;
+    gap: 16px;
+    align-items: center;
+  }
+  #our-brand-section h1 {
+    position: static;
+    text-align: center;
+    width: 100%;
+  }
+  #our-brand-section > p {
+    font-size: 1rem;
+    text-align: center;
+    max-width: 100%;
+    margin-bottom: 10px;
+  }
+  .our-brand-able-farm-logo {
+    width: 160px;
+  }
+}
+
+/*--Private brand section--*/
+#private-brand-section * {
+  margin: 0;
+}
+#private-brand-section {
+  background-color: #ddd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  gap: 200px;
+  padding: 40px 60px;
+  text-align: center;
+}
+.private-brand-section-main-info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.private-brand-section-main-info h1 {
+  font-size: 3rem;
+  color: var(--dark-blue);
+  line-height: 1.2;
+}
+
+.private-brand-section-main-info p {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.private-brand-section-button {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-self: flex-end;
+  align-items: center;
+  justify-content: center;
+}
+.private-brand-section-button > p {
+  display: block;
+  font-size: 1.2rem;
+  line-height: 1;
+  height: fit-content;
+  text-align: right;
+}
+
+.private-brand-section-button > .button > p {
+  font-size: 1.2rem;
+}
+/* TABLET (WIDTH:900px)
+--------------------------------------------- */
+@media (max-width: 900px) {
+  #private-brand-section {
+    padding: 40px;
+  }
+  .private-brand-section-main-info h1 {
+    font-size: 2.5rem;
+  }
+  .private-brand-section-main-info p {
+    font-size: 1.1rem;
+  }
+  .private-brand-section-button {
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .private-brand-section-button > p {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+  .private-brand-section-button * {
+    align-self: center;
+  }
+}
+
+/* MOBILE (WIDTH:600px)
+--------------------------------------------- */
+@media (max-width: 600px) {
+  #private-brand-section {
+    padding: 20px;
+  }
+  .private-brand-section-main-info h1 {
+    font-size: 2rem;
+  }
+  .private-brand-section-main-info {
+    gap: 12px;
+  }
+  .private-brand-section-main-info p {
+    font-size: 1rem;
+  }
+}
+
+/*--Contact form section--*/
+#contact-section {
+  position: relative;
+}
+.able-body-contact {
+  width: 160px;
+  position: absolute;
+  top: 0;
+  right: 60px;
+}
+.home-contact-form {
+  max-width: 700px;
+  padding: 60px 0px 0px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.home-contact-form > h1,
+.home-contact-form > p {
+  text-align: center;
+  margin: 0;
+}
+
+.home-contact-form > h1 {
+  color: var(--able-blue);
+  font-size: 3rem;
+}
+
+.home-contact-form > p {
+  font-size: 1.1em;
+}
+#form-contact-home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.contact-form-element {
+  width: 100%;
+}
+.contact-form-element label {
+  display: block;
+}
+
+.contact-form-element input:not(input[type="checkbox"]),
+.contact-form-element textarea {
+  width: 100%;
+  padding: 6px 8px;
+}
+
+.bigger-label {
+  color: var(--dark-blue);
+  font-weight: bold;
+  font-size: 1.4em;
+  margin-bottom: 5px;
+  margin-top: 10px;
+}
+
+#check-label {
+  display: inline;
+  font-size: 1.1em;
+}
+
+.landscape-contact {
+  width: 100%;
+}
+
+#contact-button {
+  align-self: center;
+  margin-top: 16px;
+}
+
+.classic-link {
+  color: var(--able-blue);
+  text-decoration: underline;
+}
+
+#contact-button {
+  color: white;
+  background: var(--able-farm-green);
+  line-height: 1;
+  padding: 12px 32px;
+  font-size: 1.4rem;
+  margin-top: 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#contact-button:hover {
+  background-color: var(--dark-blue);
+}
+
+/*--Our clients section--*/
+#our-clients-section {
+  padding: 60px;
+  text-align: center;
+}
+.text-our-clients h1 {
+  color: var(--dark-blue);
+  font-size: 3rem;
+  margin: 0;
+  font-family: "Raleway", sans-serif;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.text-our-clients p {
+  font-size: 1.2rem;
+  margin: 0;
+  margin-bottom: 36px;
+}
+
+.our-clients-logos-layout {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+.client-logo {
+  background-color: #fafafa;
+  border: 1px solid #666;
+  border-radius: 10px;
+  width: 250px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  line-height: 1;
+  font-size: 2rem;
+  color: #666;
+  font-weight: bold;
+  font-family: "Raleway", sans-serif;
+  text-align: center;
+  justify-content: center;
+  filter: drop-shadow(4px 4px 4px #aaa);
+}
+
+/*--Manufacturing partner section--*/
+#manufacturing-partner-section {
+  padding: 60px 60px 100px 60px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+}
+#manufacturing-partner-section p {
+  margin: 0;
+  line-height: 1.2;
+  font-size: 2.4rem;
+  font-weight: bold;
+  font-style: italic;
+  display: inline-block;
+  width: fit-content;
+  max-width: 400px;
+  text-align: right;
+  color: var(--dark-blue);
+}
+
+#manufacturing-partner-section .button {
+  font-size: 2rem;
+  background-color: var(--able-farm-green);
+  color: white;
+  padding: 8px 50px;
+}
+
+#manufacturing-partner-section .button:hover {
+  background-color: var(--dark-blue);
 }
